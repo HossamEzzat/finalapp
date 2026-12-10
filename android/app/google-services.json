@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "815839342732",
+    "project_id": "swauth-98598",
+    "storage_bucket": "swauth-98598.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:815839342732:android:6eaaf45f111f263eda8ba9",
+        "android_client_info": {
+          "package_name": "com.example.finalapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9h6lv3ohc4edojsETy_XFHCe2eMJwqC4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
