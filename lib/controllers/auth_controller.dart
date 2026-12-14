@@ -2,7 +2,7 @@ import 'package:finalapp/models/firebase_service.dart';
 import 'package:material_ui/material_ui.dart';
 
 class AuthController extends ChangeNotifier {
-  final FirebaseService firebaseService;
+  final AppFirebaseService firebaseService;
 
   AuthController(this.firebaseService);
 

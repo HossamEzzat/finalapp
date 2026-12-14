@@ -6,9 +6,11 @@ import 'package:material_ui/material_ui.dart';
 
 class ProductController extends ChangeNotifier {
   final ApiService apiService;
-  final FirebaseService firebaseService;
+  final AppFirebaseService firebaseService;
   final CacheService cacheService;
+
   ProductController(this.apiService, this.firebaseService, this.cacheService);
+
   List<ProductModel> products = [];
   bool isLoading = false;
   String? errorMessage;
